@@ -1,0 +1,133 @@
+.date-time-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.date-time-slide__eyebrow {
+  font-family: var(--font-display);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--c-gold);
+  margin: 0 0 1rem;
+}
+
+.date-time-slide__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: normal;
+  color: var(--c-maroon);
+  margin: 0;
+}
+
+.date-time-slide__date {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  color: var(--c-maroon);
+  margin: 0.5rem 0 0;
+}
+
+.date-time-slide__day-time {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  color: var(--c-ink);
+  margin: 0.25rem 0 0;
+}
+
+.date-time-slide__note {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: var(--fs-small);
+  color: var(--c-ink);
+  margin: 0.5rem 0 0;
+}
+
+.date-time-slide__timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: relative;
+}
+
+.date-time-slide__timeline::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 5px;
+  width: var(--arch-stroke);
+  background: var(--c-gold-light);
+}
+
+.date-time-slide__timeline-item {
+  position: relative;
+  padding-left: 2rem;
+  text-align: left;
+}
+
+.date-time-slide__timeline-node {
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--c-gold);
+}
+
+.date-time-slide__timeline-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: normal;
+  color: var(--c-maroon);
+  margin: 0;
+}
+
+.date-time-slide__timeline-meta {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  color: var(--c-ink);
+  margin: 0.25rem 0 0;
+}
+
+.date-time-slide__timeline-venue {
+  margin-top: 0.75rem;
+}
+
+.date-time-slide__timeline-venue-label {
+  font-family: var(--font-display);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--c-gold);
+  margin: 0 0 0.35rem;
+}
+
+.date-time-slide__directions {
+  display: inline-block;
+  margin-top: 0.55rem;
+  padding: 0.55em 1.1em;
+  border: 1px solid var(--c-gold-light);
+  border-radius: var(--r-sm);
+  font-family: var(--font-display);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--c-maroon);
+  background: rgba(250, 243, 230, 0.6);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.date-time-slide__directions:hover,
+.date-time-slide__directions:focus-visible {
+  color: var(--c-parchment);
+  background: var(--c-maroon);
+}

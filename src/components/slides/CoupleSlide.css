@@ -1,0 +1,57 @@
+.couple-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transform: translateY(calc(-2rem - 20px));
+}
+
+.couple-slide__deva {
+  font-family: var(--font-deva);
+  font-size: var(--fs-h2);
+  color: var(--c-maroon);
+  margin: 0;
+}
+
+.couple-slide__eyebrow {
+  font-family: var(--font-display);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--c-gold);
+  margin: 0.5rem 0 1rem;
+}
+
+.couple-slide__person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.couple-slide__name {
+  font-family: 'Chopin Script', cursive;
+  font-size: 36px;
+  font-weight: normal;
+  color: var(--c-maroon);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.couple-slide__lineage {
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  color: var(--c-ink);
+  max-width: 32ch;
+  margin: 0;
+}
+
+.couple-slide__invite {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--c-ink);
+  max-width: 44ch;
+  margin: 1.25rem 0 0;
+}

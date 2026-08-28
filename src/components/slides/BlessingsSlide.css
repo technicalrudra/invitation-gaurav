@@ -1,0 +1,87 @@
+.blessings-slide {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100dvh - (var(--gutter) * 2));
+  padding: 2rem clamp(1rem, 4vw, 2.5rem);
+  text-align: center;
+  width: 100%;
+  border: 1px solid rgba(184, 137, 46, 0.28);
+  background:
+    linear-gradient(135deg, rgba(184, 137, 46, 0.18) 0 1px, transparent 1px 100%) top left / 92px 92px no-repeat,
+    linear-gradient(225deg, rgba(184, 137, 46, 0.18) 0 1px, transparent 1px 100%) top right / 92px 92px no-repeat,
+    linear-gradient(45deg, rgba(184, 137, 46, 0.18) 0 1px, transparent 1px 100%) bottom left / 92px 92px no-repeat,
+    linear-gradient(315deg, rgba(184, 137, 46, 0.18) 0 1px, transparent 1px 100%) bottom right / 92px 92px no-repeat,
+    rgba(250, 243, 230, 0.82);
+}
+
+.blessings-slide__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: normal;
+  color: var(--c-maroon);
+  margin: 0;
+}
+
+.blessings-slide__ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(62%, 260px);
+  margin: 0 0 1rem;
+}
+
+.blessings-slide__ornament::before,
+.blessings-slide__ornament::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--c-gold-light);
+}
+
+.blessings-slide__ornament span {
+  width: 12px;
+  height: 12px;
+  margin: 0 0.75rem;
+  border: 1px solid var(--c-gold);
+  transform: rotate(45deg);
+}
+
+.blessings-slide__ornament--bottom {
+  margin: 1rem 0 0;
+}
+
+.blessings-slide__names {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  columns: 2;
+  column-gap: clamp(1.5rem, 5vw, 3rem);
+  max-width: 560px;
+  width: 100%;
+}
+
+.blessings-slide__name {
+  break-inside: avoid;
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  color: var(--c-ink);
+  line-height: 1.35;
+  margin: 0 0 0.45rem;
+}
+
+.blessings-slide__note {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-style: italic;
+  color: var(--c-maroon);
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 520px) {
+  .blessings-slide__names {
+    columns: 1;
+  }
+}
